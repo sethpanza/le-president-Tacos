@@ -192,7 +192,7 @@ form.addEventListener("submit", function (e) {
     Suppléments :${supplements.join(", ") || "Aucun"}
     Boissons :${boissons.join(", ") || "Aucune"}
     Adresse: ${commentaire || "Aucun"} `;
-    const numero = "243821603533";
+    const numero = "243855256817";
     const url = `https://wa.me/${numero}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank");
 }); 
