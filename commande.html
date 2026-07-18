@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title>COMMANDE TACOS</title>
+        <meta charset="UTf-8"/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"> <!--j'importe les icônes grâce à FontAwesome-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <header>
+            <div class="anniv">
+                <div class="logo">
+                    <img src="IMG/logo_tacos.jpg" alt="logo du tacos president"/>
+                </div>
+                <div class="nom">
+                    <h1>LE TACOS PRESIDENT</h1>
+                </div>
+            </div>
+            <div class="annim">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>  
+        </header>
+        <div class="main">
+            <div class="compart1">
+            <div class="sous_main1">
+                <h1>CREEZ LE TACOS DE VOS RÊVES</h1>
+            </div>
+            <div class="sous_main2">
+                <form id="facture">
+                    <p>
+                        <label for="nombre">Entrez le nombre de tacos</label> : 
+                        <input type="number" name="nombre" id="nbr_tacos"  min="1" max="100" required="required"/>
+                    </p>
+                    <fieldset class="maison">
+                        <legend>Choix de la taille<span class="urg">*</span> </legend>
+                        <p>
+                            Voulez-vous un :
+                            <br>
+                            <input type="radio" name="taille" value="tacos_l" id="tacos_l">
+                            <label for="tacos_l">Tacos taille L</label>
+                            <br>
+                            <input type="radio" name="taille" value="tacos_ls" id="tacos_ls">
+                            <label for="tacos_ls">Tacos taille L(spécial)</label>
+                            <br>
+                            <input type="radio" name="taille" value="tacos_xl" id="tacos_xl">
+                            <label for="tacos_xl">Tacos taille XL</label>
+                        </p>
+                    </fieldset>
+                    <fieldset class="maisons">
+                        <legend>Choix des viandes<span class="urg">*</span> </legend>
+                        <p>
+                            Quelles viandes prendriez-vous :
+                        </p>
+                        <div class="chambre">
+                            <div class="pc">
+                                <input type="checkbox" name="viande" value="vnd_hch" id="vnd_hch">
+                                <label for="vnd_hch">Viande hachée</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="viande" value="poulet" id="poulet">
+                                <label for="poulet">Poulet</label>
+                            </div>
+                            <div class="pc">
+                            <input type="checkbox" name="viande" value="scss_goma" id="scss_goma">
+                                <label for="scss_goma">Saucisse de Goma</label>
+                                </div>
+                            <div class="pc">
+                                <input type="checkbox" name="viande" value="merguez" id="merguez">
+                                <label for="merguez">Merguez</label>   
+                            </div>
+                                                      
+                        </div>    
+                    </fieldset>
+                    <fieldset class="maisons">
+                        <legend>Choix des sauces<span class="urg">*</span> </legend>
+                        <p>
+                            Quelles sauces prendriez-vous :
+                        </p>
+                        <div class="chambre">
+                            <div class="pc">
+                                <input type="checkbox" name="sauce" value="mayo" id="mayo">
+                                <label for="mayo">Mayonaise</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="sauce" value="ketchup" id="ketchup">
+                                <label for="ketchup">Ketchup</label>
+                            </div> 
+                            <div class="pc">
+                                <input type="checkbox" name="sauce" value="bg_bg" id="bg_bg">
+                                <label for="bg_bg">Biggy Burger</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="sauce" value="cocktail" id="cocktail">
+                                <label for="cocktail">Cocktail</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="sauce" value="alg" id="alg">
+                                <label for="alg">Algérienne</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="sauce" value="curry" id="curry">
+                                <label for="curry">Curry</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="sauce" value="barb" id="barb">
+                                <label for="barb">Barbecue</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="sauce" value="sam" id="sam">
+                                <label for="sam">Samorai</label>
+                            </div>
+                        </div>
+                    </fieldset>
+                    <fieldset class="maisons">
+                        <legend>Choix des supplements</legend>
+                        <div class="chambre">
+                            <div class="pc">
+                                <input type="checkbox" name="supplement" value="choux" id="choux">
+                                <label for="choux">Choux</label></div>
+                            <div class="pc">
+                                <input type="checkbox" name="supplement" value="cheddar" id="cheddar">
+                                <label for="cheddar">Cheddar</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="supplement" value="gouda_jeune" id="gouda_jeune">
+                                <label for="gouda_jeune">Gouda jaune</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="supplement" value="jambo_dinde" id="jambo_dinde">
+                                <label for="jambo_dinde">Jambo de dinde</label>
+                            </div>
+                            <div class="pc">
+                                <input type="checkbox" name="supplement" value="salami" id="salami">
+                                <label for="salami">Salami</label>
+                            </div>
+                        </div>
+                    </fieldset>
+                    <fieldset class="maison">
+                        <legend>Choix de la boisson</legend>
+                        <p>
+                            Quelles boissons prendriez-vous:
+                        </p>
+                        <div class="chambre">
+                            <label for="coca">Coca</label>
+                            <input type="number" name="boisson" value="0" id="coca"  min="0" max="100">
+                            <label for="fanta">Fanta</label>
+                            <input type="number" name="boisson" value="0" id="fanta"  min="0" max="100">
+                            <label for="sprite">Sprite</label>
+                            <input type="number" name="boisson" value="0" id="sprite"  min="0" max="100">
+                            <label for="vinto">Vinto</label>
+                            <input type="number" name="boisson" value="0" id="vinto"  min="0" max="100">
+                            <label for="xxl">XXL</label>
+                            <input type="number" name="boisson" value="0" id="xxl"  min="0" max="100">
+                        </div>
+                        
+                    </fieldset>
+                    <fieldset class="maison">
+                        <legend>Adresse</legend>
+                        <textarea name="commentaire" id="commentaire" placeholder="informations supplémentaires..." class="cmt" required="required"></textarea>
+                    </fieldset>
+                     <input type="submit" value="Commander" class="cmd"/>  
+                </form> 
+            </div>
+            </div>
+            <div class="compart2">
+                <div class="resume">
+                    <h2>🛒 Votre commande</h2>
+                    <p>
+                        <strong>Nombre :</strong>
+                        <span id="resumeNombre">0</span>
+                    </p>
+                    <p>
+                        <strong>Taille :</strong> 
+                        <span id="resumeTaille">Aucune</span>
+                    </p>
+                    <p>
+                        <strong>Viandes :
+                        <ul id="resumeViandes"></ul>
+                    </p>
+                    <p>
+                        <strong>Sauces :</strong>
+                        <ul id="resumeSauces"></ul>
+                    </p>
+                    <p>
+                        <strong>Suppléments :</strong>
+                        <ul id="resumeSupplements"></ul>
+                    </p>
+                    <p>
+                        <strong>Boissons :</strong>
+                        <ul id="resumeBoissons"></ul>
+                    </p>
+                </div>
+                    <h3>Total :</h3>
+
+                    <p id="prixTotal">0 FC</p>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+    <footer>
+            <div class="pied">
+                <div>
+                    <p>Copyright &copy; 2024 Le Tacos Président. Tous droits réservés.</p>
+                </div>
+                <div class="pieder" >
+                    <p id="contact">Contactez-nous :
+                        <ul>
+                          <li>
+                              <a href="https://wa.me/243821603533?text=Bonjour%20!">
+                                  <button type="button">
+                                      <i class="fa-brands fa-whatsapp fa-2xl" style="color: #2f5d4e;"></i>
+                                  </button>
+                              </a>
+                          </li>
+                          <li>
+                                <a href="https://www.facebook.com/profile.php?id=100064198085838">
+                                    <button type="button">
+                                        <i class="fa-brands fa-facebook fa-2xl" style="color: #2f5d4e;"></i>
+                                    </button>
+                                </a>
+                          </li>
+                      </ul>
+                  </p>
+              </div>     
+          </div>  
+        </footer>
+</html> 
