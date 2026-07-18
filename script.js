@@ -118,6 +118,40 @@ document.querySelectorAll("input").forEach(function(input){
 });
 mettreAJourResume();
 calculerPrix();
+// == limiter le choix des viande == //
+
+const tailles = document.querySelectorAll('input[name="taille"]');
+const viandes = document.querySelectorAll('input[name="viande"]');
+tailles.forEach(taille => {
+    taille.addEventListener("change", function () {
+        if (this.value === "tacos_l") {
+
+            // Quand on choisit L, on limite à 2 viandes
+            viandes.forEach(v => {
+                v.checked = false;
+            });
+            viandes.forEach(v => {
+                v.addEventListener("change", limiterViandes);
+            });
+        } else {
+
+            // Pour les autres tailles, on enlève la limite
+            viandes.forEach(v => {
+                v.removeEventListener("change", limiterViandes);
+            });
+        }
+    });
+});
+
+function limiterViandes() {
+    const selection = document.querySelectorAll('input[name="viande"]:checked');
+    if (selection.length > 2) {
+
+        this.checked = false;
+
+        alert("Pour un tacos taille L, vous pouvez choisir seulement 2 viandes maximum.");
+    }
+}
 // == envoi de la commande ==
 const form = document.getElementById("facture");
 
@@ -158,41 +192,7 @@ form.addEventListener("submit", function (e) {
     Suppléments :${supplements.join(", ") || "Aucun"}
     Boissons :${boissons.join(", ") || "Aucune"}
     Adresse: ${commentaire || "Aucun"} `;
-    const numero = "254740869563";
+    const numero = "243821603533";
     const url = `https://wa.me/${numero}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank");
 }); 
-// == limiter le choix des viande == //
-
-const tailles = document.querySelectorAll('input[name="taille"]');
-const viandes = document.querySelectorAll('input[name="viande"]');
-tailles.forEach(taille => {
-    taille.addEventListener("change", function () {
-        if (this.value === "tacos_l") {
-
-            // Quand on choisit L, on limite à 2 viandes
-            viandes.forEach(v => {
-                v.checked = false;
-            });
-            viandes.forEach(v => {
-                v.addEventListener("change", limiterViandes);
-            });
-        } else {
-
-            // Pour les autres tailles, on enlève la limite
-            viandes.forEach(v => {
-                v.removeEventListener("change", limiterViandes);
-            });
-        }
-    });
-});
-
-function limiterViandes() {
-    const selection = document.querySelectorAll('input[name="viande"]:checked');
-    if (selection.length > 2) {
-
-        this.checked = false;
-
-        alert("Pour un tacos taille L, vous pouvez choisir seulement 2 viandes maximum.");
-    }
-}
